@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survival Game - Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .shop-container {
+            max-width: 800px;
+            width: 90%;
+            padding: 20px;
+        }
+
+        .shop-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            color: white;
+        }
+
+        .gold-display {
+            font-family: 'Orbitron', sans-serif;
+            color: #fbbf24;
+            font-size: 1.5rem;
+            text-shadow: 0 0 10px rgba(251, 191, 36, 0.5);
+        }
+
+        .items-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .item-card {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .item-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            border-color: var(--primary-color);
+        }
+
+        .item-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .item-name {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+
+        .item-desc {
+            font-size: 0.8rem;
+            color: #94a3b8;
+            margin-bottom: 1rem;
+        }
+
+        .item-price {
+            display: block;
+            color: #fbbf24;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container shop-container">
+        <div class="shop-header">
+            <h1 class="game-title" style="font-size: 2rem;">Supply Depot</h1>
+            <div id="userGold" class="gold-display">Gold: 0</div>
+        </div>
+
+        <div id="itemsGrid" class="items-grid">
+            <!-- Items will be populated by JS -->
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <button id="backBtn" class="btn secondary">Back to Menu</button>
+        </div>
+
+        <div id="messageBox" class="message-box hidden"
+            style="position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); width: 300px;"></div>
+    </div>
+    <script src="shop.js"></script>
+</body>
+
+</html>

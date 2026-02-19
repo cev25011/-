@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survival Game - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <h1 class="game-title">Survival Game</h1>
+            <p class="subtitle">Enter the Wasteland</p>
+            
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username" required>
+                <div class="line"></div>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" required>
+                <div class="line"></div>
+            </div>
+
+            <div class="actions">
+                <button id="btnLogin" class="btn primary">Login</button>
+                <button id="btnRegister" class="btn secondary">Register</button>
+            </div>
+            
+            <div id="messageBox" class="message-box hidden"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

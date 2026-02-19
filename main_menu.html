@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survival Game - Main Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container menu-container">
+        <div class="menu-box">
+            <h1 id="welcomeMessage" class="game-title">Welcome, Survivor</h1>
+            <p id="statsDisplay" class="stats-text">Gold: 0 | Level: 1</p>
+
+            <div class="menu-actions">
+                <button id="btnGameStart" class="btn primary large">Start Game</button>
+                <button id="btnShop" class="btn secondary large">Shop</button>
+                <button id="btnAdmin" class="btn danger large hidden">Admin Panel</button>
+                <button id="btnLogout" class="btn outline">Logout</button>
+            </div>
+        </div>
+    </div>
+    <script src="main_menu.js"></script>
+</body>
+
+</html>
